@@ -76,8 +76,8 @@
                 "prsMerged": 2
             },
             "6m": {
-                "commits": 1,
-                "prsOpened": 1,
+                "commits": 0,
+                "prsOpened": 0,
                 "prsMerged": 1
             },
             "3m": {
@@ -935,7 +935,7 @@
             },
             "6m": {
                 "commits": 0,
-                "prsOpened": 3,
+                "prsOpened": 0,
                 "prsMerged": 1
             },
             "3m": {
